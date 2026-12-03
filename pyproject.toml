@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alfa-browser"
+version = "0.1.0"
+description = "A high quality web browser with built-in debugging tools, powered by Qt WebEngine."
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.6", "PyQt6-WebEngine>=6.6"]
+
+[project.scripts]
+alfa-browser = "alfa_browser.app:main"
+
+[tool.setuptools.packages.find]
+include = ["alfa_browser*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
